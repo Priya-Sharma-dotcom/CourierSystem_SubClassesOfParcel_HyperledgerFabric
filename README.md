@@ -43,7 +43,7 @@ A complete Java-based project for managing a parcel delivery tracking system on 
 
 ### ✅ Prerequisites
 
-* Node.js, Fabric binaries installed
+* Fabric binaries installed
 * Java 11+
 * Hyperledger Fabric test network running (`test-network`)
 
