@@ -9,7 +9,7 @@ import com.owlike.genson.annotation.JsonProperty;
 public final class StandardParcel extends Parcel {
 
     @Property
-    public final String deliveryDate;
+    private final String deliveryDate;
 
     public StandardParcel(
         @JsonProperty("id") final String id,
@@ -34,10 +34,10 @@ public final class StandardParcel extends Parcel {
     @Override
     public String toString() {
         return this.getClass().getSimpleName() + '@' + Integer.toHexString(hashCode()) + " { " +
-               "id=\"" + id + "\", " +
-               "sender=\"" + sender + "\", " +
-               "receiver=\"" + receiver + "\", " +
-               "status=\"" + status + "\", " +
-               "deliveryDate=\"" + deliveryDate + "\" }";
+               "id=\"" + getId() + "\", " +
+               "sender=\"" + getSender() + "\", " +
+               "receiver=\"" + getReceiver() + "\", " +
+               "status=\"" + getStatus() + "\", " +
+               "deliveryDate=\"" + getDeliveryDate() + "\" }";
     }
 }
