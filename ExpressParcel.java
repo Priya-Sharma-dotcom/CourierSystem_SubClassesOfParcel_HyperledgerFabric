@@ -9,13 +9,13 @@ import com.owlike.genson.annotation.JsonProperty;
 public final class ExpressParcel extends Parcel {
 
     @Property
-    public final double expressFee;
+    private final double expressFee;
 
     @Property
-    public final String deliveryTime;
+    private final String deliveryTime;
 
     @Property
-    public final boolean priorityHandling;
+    private final boolean priorityHandling;
 
     public ExpressParcel(
         @JsonProperty("id") final String id,
@@ -52,12 +52,12 @@ public final class ExpressParcel extends Parcel {
     @Override
     public String toString() {
         return this.getClass().getSimpleName() + '@' + Integer.toHexString(hashCode()) + " { " +
-               "id=\"" + id + "\", " +
-               "sender=\"" + sender + "\", " +
-               "receiver=\"" + receiver + "\", " +
-               "status=\"" + status + "\", " +
-               "expressFee=" + expressFee + ", " +
-               "deliveryTime=\"" + deliveryTime + "\", " +
-               "priorityHandling=" + priorityHandling + " }";
+               "id=\"" + getId() + "\", " +
+               "sender=\"" + getSender() + "\", " +
+               "receiver=\"" + getReceiver() + "\", " +
+               "status=\"" + getStatus() + "\", " +
+               "expressFee=" + getExpressFee() + ", " +
+               "deliveryTime=\"" + getDeliveryTime() + "\", " +
+               "priorityHandling=" + isPriorityHandling() + " }";
     }
 }
