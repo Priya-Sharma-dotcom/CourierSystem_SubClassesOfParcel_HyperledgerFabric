@@ -11,16 +11,16 @@ import com.owlike.genson.annotation.JsonProperty;
 public abstract class Parcel {
 
     @Property
-    public final String id;
+    private final String id;
 
     @Property
-    public final String sender;
+    private final String sender;
 
     @Property
-    public String receiver;
+    private String receiver;
 
     @Property
-    public String status;
+    private String status;
 
     public Parcel(
         @JsonProperty("id") final String id,
@@ -77,9 +77,9 @@ public abstract class Parcel {
     @Override
     public String toString() {
         return this.getClass().getSimpleName() + '@' + Integer.toHexString(hashCode()) + " { " +
-               "id=\"" + id + "\", " +
-               "sender=\"" + sender + "\", " +
-               "receiver=\"" + receiver + "\", " +
-               "status=\"" + status + "\" }";
+               "id=\"" + getId() + "\", " +
+               "sender=\"" + getSender() + "\", " +
+               "receiver=\"" + getReceiver() + "\", " +
+               "status=\"" + getStatus() + "\" }";
     }
 }
