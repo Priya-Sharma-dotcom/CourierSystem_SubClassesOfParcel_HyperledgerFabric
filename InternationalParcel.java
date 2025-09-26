@@ -11,13 +11,13 @@ import java.util.Objects;
 public final class InternationalParcel extends Parcel {
 
     @Property
-    public final String originCountry;
+    private final String originCountry;
 
     @Property
-    public final String destinationCountry;
+    private final String destinationCountry;
 
     @Property
-    public final String customsDeclaration;
+    private final String customsDeclaration;
 
     public InternationalParcel(
         @JsonProperty("id") final String id,
@@ -59,12 +59,12 @@ public final class InternationalParcel extends Parcel {
     @Override
     public String toString() {
         return this.getClass().getSimpleName() + '@' + Integer.toHexString(hashCode()) + " { " +
-               "id=\"" + id + "\", " +
-               "sender=\"" + sender + "\", " +
-               "receiver=\"" + receiver + "\", " +
-               "status=\"" + status + "\", " +
-               "originCountry=\"" + originCountry + "\", " +
-               "destinationCountry=\"" + destinationCountry + "\", " +
-               "customsDeclaration=\"" + customsDeclaration + "\" }";
+               "id=\"" + getId() + "\", " +
+               "sender=\"" + getSender() + "\", " +
+               "receiver=\"" + getReceiver() + "\", " +
+               "status=\"" + getStatus() + "\", " +
+               "originCountry=\"" + getOriginCountry() + "\", " +
+               "destinationCountry=\"" + getDestinationCountry() + "\", " +
+               "customsDeclaration=\"" + getCustomsDeclaration() + "\" }";
     }
 }
