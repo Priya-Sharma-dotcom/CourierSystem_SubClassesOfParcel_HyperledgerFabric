@@ -9,10 +9,10 @@ import com.owlike.genson.annotation.JsonProperty;
 public final class FragileParcel extends Parcel {
 
     @Property
-    public final String handlingInstructions;
+    private final String handlingInstructions;
 
     @Property
-    public final boolean extraCushioning;
+    private final boolean extraCushioning;
 
     public FragileParcel(
         @JsonProperty("id") final String id,
@@ -43,11 +43,11 @@ public final class FragileParcel extends Parcel {
     @Override
     public String toString() {
         return this.getClass().getSimpleName() + '@' + Integer.toHexString(hashCode()) + " { " +
-               "id=\"" + id + "\", " +
-               "sender=\"" + sender + "\", " +
-               "receiver=\"" + receiver + "\", " +
-               "status=\"" + status + "\", " +
-               "handlingInstructions=\"" + handlingInstructions + "\", " +
-               "extraCushioning=" + extraCushioning + " }";
+               "id=\"" + getId() + "\", " +
+               "sender=\"" + getSender() + "\", " +
+               "receiver=\"" + getReceiver() + "\", " +
+               "status=\"" + getStatus() + "\", " +
+               "handlingInstructions=\"" + getHandlingInstructions() + "\", " +
+               "extraCushioning=" + isExtraCushioning() + " }";
     }
 }
